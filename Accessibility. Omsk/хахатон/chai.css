@@ -1,0 +1,35 @@
+body {
+	text-align: center;
+	background-color:lightgreen;
+}
+#limonad {
+	background-color: 319352;
+	position: fixed;
+	top: 18%;
+	left: 12%;
+	transform: translate(-50%, -50%);
+	width: 390px;
+}
+#tarhun {
+	background-color: 078030;
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	width: 450px;
+}
+#dushes {
+	background-color: 4BE27E;
+	position: fixed;
+	top: 69%;
+	left: 88%;
+	transform: translate(-50%, -50%);
+	width: 400px;
+}
+a {
+	color: 800000;
+	text-decoration: none;
+}
+h1{
+	color:brown;
+}
